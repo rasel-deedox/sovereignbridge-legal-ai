@@ -123,7 +123,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         className={`flex-1 max-w-7xl w-full mx-auto px-4 py-6 ${
           isVaultMode
             ? ''
-            : '[&_h1]:text-[#111111] [&_h2]:text-[#111111] [&_h3]:text-[#111111] [&_.bg-slate-900]:bg-white/90 [&_.bg-slate-900]:border-black/[0.08] [&_.bg-slate-900]:text-[#111111] [&_.bg-slate-950]:bg-[#F5F4F0] [&_.bg-slate-950\\/60]:bg-[#F5F4F0]/80 [&_.text-white]:text-[#111111] [&_.text-slate-300]:text-[#111111]/80 [&_.text-slate-400]:text-[#111111]/60 [&_.border-slate-800]:border-black/[0.08] [&_.divide-slate-800]:divide-black/[0.06] [&_.divide-slate-800\\/70]:divide-black/[0.06]'
+            : '[&_h1]:text-[#111111] [&_h2]:text-[#111111] [&_h3]:text-[#111111] [&_.bg-slate-900]:bg-white [&_.bg-slate-900]:rounded-[28px] [&_.bg-slate-900]:border-black/[0.07] [&_.bg-slate-900]:shadow-sm [&_.bg-slate-900]:text-[#111111] [&_.bg-slate-950]:bg-[#F5F4F0] [&_.text-white]:text-[#111111] [&_.text-slate-300]:text-[#111111]/80 [&_.text-slate-400]:text-[#111111]/55 [&_.text-sky-400]:text-[#3D4F1B] [&_.text-sky-300]:text-[#111111] [&_.text-emerald-300]:text-[#1F9D6B] [&_.text-emerald-200]:text-[#111111] [&_.text-amber-300]:text-[#8C6849] [&_.border-slate-800]:border-black/[0.07] [&_.divide-slate-800]:divide-black/[0.06]'
         }`}
       >
         {children}
