@@ -2,8 +2,25 @@
 
 @layer base {
   body {
-    background-color: #0b1120;
-    color: #e2e8f0;
-    font-family: Inter, system-ui, -apple-system, sans-serif;
+    background-color: #F5F4F0;
+    background-image:
+      radial-gradient(at 12% 8%, rgba(232, 214, 195, 0.42) 0px, transparent 52%),
+      radial-gradient(at 88% 12%, rgba(204, 224, 200, 0.35) 0px, transparent 48%);
+    color: #111111;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
   }
+
+  h1, h2 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(245, 244, 240, 0.68));
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 12px 40px rgba(17, 17, 17, 0.06);
 }
